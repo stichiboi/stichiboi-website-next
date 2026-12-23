@@ -7,7 +7,6 @@ export function useAnalyser() {
       ?.getUserMedia({
         video: false,
         audio: {
-          suppressLocalAudioPlayback: false,
           noiseSuppression: true
         }
       })
